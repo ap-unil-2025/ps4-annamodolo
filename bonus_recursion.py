@@ -118,7 +118,6 @@ def flatten_list(nested_list):
 
     return flat_list
 
-
 # Test cases
 if __name__ == "__main__":
     print("Testing Recursive Functions...")
